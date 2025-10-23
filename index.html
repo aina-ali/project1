@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" placeholder="Enter any Number" id="input">
+    <button type="submit" onclick="check()"></button>
+    <p id="output"></p>
+    <script>
+        function check(){
+            var input = Number(document.getElementById("input").value);
+            if(input%2==0){
+                document.getElementById("output").innerText = "The number you entered is even.";
+            }
+        }
+    </script>
+</body>
+</html>
